@@ -1,0 +1,90 @@
+* { box-sizing: border-box; }
+:root { --blue: #000080; --light-blue: #1084d0; --silver: #c0c0c0; }
+body {
+  margin: 0; min-height: 100vh; color: #111;
+  font-family: Tahoma, Verdana, Arial, sans-serif; font-size: 13px;
+  background-color: #087e83;
+  background-image:
+    radial-gradient(ellipse at 50% 120%, rgba(0, 30, 80, .25), transparent 55%),
+    repeating-linear-gradient(135deg, rgba(255,255,255,.035) 0 2px, transparent 2px 7px);
+}
+.desktop { min-height: 100vh; padding: 42px 18px 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.window {
+  width: min(820px, 100%); background: var(--silver); border: 2px solid #eee;
+  border-right-color: #555; border-bottom-color: #555;
+  box-shadow: 3px 3px 0 rgba(0,0,0,.3), 0 16px 45px rgba(0,0,0,.22);
+}
+.titlebar {
+  height: 30px; padding: 3px 5px; display: flex; align-items: center; justify-content: space-between;
+  color: white; font-weight: bold; letter-spacing: .1px;
+  background: linear-gradient(90deg, #000080, #1084d0 75%, #5aa9e5);
+}
+.title-left { display: flex; gap: 7px; align-items: center; }
+.tiny-icon { font-size: 15px; }
+.window-controls { display: flex; gap: 3px; }
+.window-controls span {
+  width: 19px; height: 19px; display: grid; place-items: center; line-height: 1;
+  color: #111; font-family: Arial; font-size: 13px; font-weight: bold;
+  background: var(--silver); border: 1px solid white; border-right-color: #444; border-bottom-color: #444;
+}
+.window-controls .close { color: white; background: #c75050; }
+.menu-bar { height: 25px; display: flex; gap: 20px; align-items: center; padding: 0 9px; background: var(--silver); border-bottom: 1px solid #888; }
+.address-bar { padding: 5px 8px; display: flex; gap: 8px; align-items: center; border-bottom: 1px solid #888; }
+.address-label { color: #444; }
+.address-field { height: 23px; flex: 1; display: flex; align-items: center; gap: 7px; padding: 2px 6px; background: white; border: 1px solid #777; box-shadow: inset 1px 1px 2px #aaa; }
+.go { margin-left: auto; padding: 2px 10px; background: var(--silver); border: 1px solid white; border-right-color: #555; border-bottom-color: #555; }
+.page { margin: 9px; padding: 25px 28px 14px; background: #fff; border: 1px solid #777; }
+.welcome { text-align: center; }
+.star { color: #d39a00; font-size: 24px; }
+.eyebrow { margin: 5px 0 0; color: #555; font-size: 10px; letter-spacing: 2px; font-weight: bold; }
+h1 { margin: 0; color: #000080; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(54px, 10vw, 78px); letter-spacing: 7px; text-shadow: 2px 2px 0 #b9b9b9; }
+.subtitle { margin: 0; color: #b00000; font-family: Georgia, serif; font-size: 12px; font-weight: bold; letter-spacing: 1.5px; }
+.rule { width: 75%; height: 3px; margin: 17px auto; border-top: 1px solid #000080; border-bottom: 1px solid #9bb6d8; }
+.intro { line-height: 1.7; color: #333; }
+.content-grid { display: grid; grid-template-columns: 185px 1fr; gap: 18px; margin-top: 25px; }
+.side-panel { border: 1px solid #999; background: #f1f1f1; padding: 8px; align-self: start; }
+.panel-heading, .section-heading { padding: 7px 9px; color: white; font-weight: bold; background: var(--blue); letter-spacing: .5px; }
+.side-panel > a { display: block; padding: 9px 5px; color: #0000ee; text-decoration: underline; border-bottom: 1px dotted #aaa; }
+.side-note { margin-top: 15px; padding: 8px; border: 1px dashed #888; background: #ffffe1; font-size: 11px; line-height: 1.5; }
+.side-note strong { color: #b00000; }
+.side-note p { margin: 5px 0 0; }
+.main-panel { min-width: 0; }
+.section-copy { margin: 12px 0; color: #444; }
+.social-list { display: grid; gap: 9px; }
+.social-link {
+  min-height: 58px; padding: 8px 11px; display: flex; align-items: center; gap: 12px;
+  color: #000080; text-decoration: none; background: #f3f6fb;
+  border: 1px solid #7c91b1; border-top-color: #dce7f7; border-left-color: #dce7f7;
+  box-shadow: 1px 1px 0 #777;
+}
+.social-link:hover { background: #e2edff; outline: 1px dotted #000080; }
+.social-link:active { transform: translate(1px, 1px); box-shadow: none; }
+.social-icon { width: 31px; height: 31px; display: grid; place-items: center; color: white; font-size: 17px; font-weight: bold; background: #000080; border: 2px outset #ddd; }
+.youtube .social-icon { background: #c90000; }
+.tiktok .social-icon { background: #111; }
+.discord .social-icon { background: #5865f2; }
+.social-link b, .social-link small { display: block; }
+.social-link b { font-size: 13px; }
+.social-link small { margin-top: 3px; color: #555; font-size: 11px; }
+.arrow { margin-left: auto; font-size: 18px; }
+.about-box { margin-top: 20px; border: 1px solid #aaa; padding: 8px; background: #fafafa; }
+.about-box p { margin: 10px 3px 3px; line-height: 1.6; color: #444; }
+.visitor { margin: 25px auto 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; font-size: 11px; }
+.visitor strong { padding: 4px 8px; color: #00ff55; background: #080808; font-family: 'Courier New', monospace; font-size: 16px; letter-spacing: 3px; border: 2px inset #888; }
+.visitor-caption { color: #666; }
+.last-updated { padding-top: 10px; text-align: center; color: #777; font-size: 10px; border-top: 1px dotted #aaa; }
+.statusbar { height: 23px; display: flex; justify-content: space-between; align-items: center; padding: 2px 7px; background: var(--silver); border-top: 1px solid white; color: #333; font-size: 11px; }
+.status-right { padding-left: 12px; border-left: 1px solid #888; }
+.desktop-caption { margin: 15px 0 0; color: rgba(255,255,255,.8); font-size: 10px; letter-spacing: 2px; text-align: center; }
+@media (max-width: 600px) {
+  .desktop { padding: 12px 7px; justify-content: flex-start; }
+  .page { margin: 6px; padding: 19px 13px 12px; }
+  .content-grid { grid-template-columns: 1fr; gap: 14px; margin-top: 19px; }
+  .side-panel { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 5px; }
+  .panel-heading { grid-column: 1 / -1; }
+  .side-panel > a { font-size: 11px; }
+  .side-note { grid-column: 1 / -1; }
+  .menu-bar { gap: 13px; font-size: 11px; }
+  .eyebrow { letter-spacing: 1px; }
+  .subtitle { line-height: 1.5; }
+}
