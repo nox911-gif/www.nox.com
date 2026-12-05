@@ -9,6 +9,7 @@
 </head>
 <body>
 
+    <!-- خلفية الفيديو -->
     <video class="background-video" autoplay muted loop playsinline>
         <source src="background.mp4" type="video/mp4">
     </video>
@@ -35,7 +36,7 @@
                 <a href="https://www.youtube.com/@nox_911"
                    target="_blank" rel="noopener noreferrer"
                    class="social-card">
-                    <div class="social-icon youtube">▶</div>
+                    <div class="social-icon">▶</div>
                     <div class="social-info">
                         <h3>يوتيوب</h3>
                         <p>@nox_911</p>
@@ -46,7 +47,7 @@
                 <a href="https://www.tiktok.com/@nox_dev"
                    target="_blank" rel="noopener noreferrer"
                    class="social-card">
-                    <div class="social-icon tiktok">♪</div>
+                    <div class="social-icon">♪</div>
                     <div class="social-info">
                         <h3>تيك توك</h3>
                         <p>@nox_dev</p>
@@ -57,7 +58,7 @@
                 <a href="https://discord.gg/i.fi"
                    target="_blank" rel="noopener noreferrer"
                    class="social-card">
-                    <div class="social-icon discord">◉</div>
+                    <div class="social-icon">◉</div>
                     <div class="social-info">
                         <h3>ديسكورد</h3>
                         <p>انضم إلى مجتمعي</p>
@@ -74,7 +75,30 @@
 
     </main>
 
-    <audio id="music" src="music.mp3" loop preload="metadata"></audio>
+    <!-- الموسيقى -->
+    <audio id="music" autoplay loop preload="auto">
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const music = document.getElementById("music");
+
+        music.volume = 0.5;
+
+        // محاولة التشغيل التلقائي
+        music.play().catch(() => {
+            // بعض المتصفحات تمنع التشغيل التلقائي بالصوت
+            // ويمكن للمتصفح السماح به بعد تفاعل الزائر
+            const startMusic = () => {
+                music.play().catch(() => {});
+                document.removeEventListener("click", startMusic);
+                document.removeEventListener("touchstart", startMusic);
+            };
+
+            document.addEventListener("click", startMusic);
+            document.addEventListener("touchstart", startMusic);
+        });
+    </script>
 
 </body>
 </html>
