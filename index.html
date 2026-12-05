@@ -1,3 +1,136 @@
-<video class="background-video" autoplay muted loop playsinline>
-    <source src="./background.mp4" type="video/mp4">
-</video>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08090d">
+    <title>NOX — Personal Space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- VIDEO BACKGROUND -->
+    <video class="background-video" autoplay muted loop playsinline>
+        <source src="background.mp4" type="video/mp4">
+    </video>
+
+    <div class="background-overlay"></div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar glass">
+        <a href="#" class="logo">NOX<span>.</span></a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#social">Social</a>
+        </div>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            Online
+        </div>
+    </nav>
+
+    <main id="home">
+
+        <!-- HERO -->
+        <section class="hero glass">
+            <div class="hero-tag">PERSONAL WEBSITE</div>
+
+            <h1>Welcome to <span>NOX</span></h1>
+
+            <p class="description">
+                Developer • Technology • Digital World
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#social" class="primary-button">Explore My Links ↗</a>
+                <a href="#about" class="secondary-button">About Me</a>
+            </div>
+
+            <div class="hero-footer">
+                <span>EST. 2026</span>
+                <span>WWW.NOX.COM</span>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about glass" id="about">
+            <div class="section-label">01 / ABOUT</div>
+            <h2>Who am I?</h2>
+            <p>
+                Welcome to my digital space.
+                A place for my projects, technology and social links.
+            </p>
+        </section>
+
+        <!-- SOCIAL -->
+        <section class="social-section" id="social">
+            <div class="section-label">02 / CONNECT</div>
+            <h2>Find me online</h2>
+
+            <div class="social-grid">
+
+                <a class="social-card glass"
+                   href="https://www.youtube.com/@nox_911"
+                   target="_blank" rel="noopener noreferrer">
+                    <div class="social-icon">▶</div>
+                    <div>
+                        <h3>YouTube</h3>
+                        <p>@nox_911</p>
+                    </div>
+                    <span class="arrow">↗</span>
+                </a>
+
+                <a class="social-card glass"
+                   href="https://www.tiktok.com/@nox_dev"
+                   target="_blank" rel="noopener noreferrer">
+                    <div class="social-icon">♪</div>
+                    <div>
+                        <h3>TikTok</h3>
+                        <p>@nox_dev</p>
+                    </div>
+                    <span class="arrow">↗</span>
+                </a>
+
+                <a class="social-card glass"
+                   href="https://discord.gg/i.fi"
+                   target="_blank" rel="noopener noreferrer">
+                    <div class="social-icon">◉</div>
+                    <div>
+                        <h3>Discord</h3>
+                        <p>Join my community</p>
+                    </div>
+                    <span class="arrow">↗</span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- MUSIC PLAYER -->
+        <section class="music-player glass">
+            <div class="music-info">
+                <div class="music-icon">♫</div>
+                <div>
+                    <h3>NOX MUSIC</h3>
+                    <p>Personal soundtrack</p>
+                </div>
+            </div>
+
+            <audio controls loop preload="metadata">
+                <source src="music.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+        </section>
+
+    </main>
+
+    <footer>
+        <span>NOX © 2026 — All Rights Reserved</span>
+        <span>Designed for the digital world.</span>
+    </footer>
+
+</body>
+</html>
